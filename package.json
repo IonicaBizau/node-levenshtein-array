@@ -1,6 +1,6 @@
 {
   "name": "levenshtein-array",
-  "version": "2.2.11",
+  "version": "2.2.12",
   "description": "Levenshtein distance for an array.",
   "main": "lib/index.js",
   "scripts": {
